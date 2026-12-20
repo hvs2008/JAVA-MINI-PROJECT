@@ -69,7 +69,7 @@ public class Quiz {
                 10,
                 "How do you correctly compare the content of two String objects in Java?",
                 new String[] { "str1 == str2","str1.equals(str2)", "• str1 = str2", "str1.compare(str2)"},
-                "C")
+                "B")
         };
     }
 
