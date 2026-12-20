@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take Quiz - JAVA QUIZ APPLICATION</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="quiz">
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">Java Quiz</a>
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="index.html">Home</a>
+                <a href="quiz.html" class="active">Take Quiz</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <section class="card quiz-card" aria-live="polite">
+            <div class="quiz-top-row">
+                <span class="question-counter" id="questionCounter">Loading quiz...</span>
+                <span class="progress-percent" id="progressPercent">0%</span>
+            </div>
+
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBarTrack">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div id="loadingMessage" class="status-message">
+                Loading questions from the Java Servlet backend...
+            </div>
+
+            <div id="errorMessage" class="error-box" hidden></div>
+
+            <div id="questionArea" hidden>
+                <h1 class="question-title" id="questionText"></h1>
+
+                <div class="options-list" id="optionsList" role="radiogroup" aria-labelledby="questionText">
+                    <!-- Option buttons A, B, C, D are rendered dynamically by js/script.js -->
+                </div>
+
+                <p class="validation-message" id="validationMessage" role="alert" hidden>
+                    Please select one option before moving to the next question.
+                </p>
+
+                <div class="quiz-footer">
+                    <a href="index.html" class="btn btn-secondary">Back to Home</a>
+                    <button type="button" class="btn btn-primary" id="nextQuestionBtn">Next Question</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Java Quiz Application &middot; Questions served via HTTP GET from QuizServlet</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

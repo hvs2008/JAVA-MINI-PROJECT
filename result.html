@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Results - JAVA QUIZ APPLICATION</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="result">
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">Java Quiz</a>
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="index.html">Home</a>
+                <a href="quiz.html">Take Quiz</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <section class="card result-card">
+            <div id="noResultState" hidden>
+                <h1>No Quiz Attempt Found</h1>
+                <p class="lead">Please complete the quiz first so the Java backend can calculate your score.</p>
+                <div class="hero-actions">
+                    <a href="quiz.html" class="btn btn-primary">Start Quiz</a>
+                </div>
+            </div>
+
+            <div id="resultContent" hidden>
+                <p class="eyebrow">Assessment Completed &middot; Scored by Java Servlet</p>
+                <h1>Quiz Results</h1>
+                <p class="lead" id="resultSubtitle"></p>
+
+                <div class="score-grid">
+                    <div class="score-box">
+                        <span class="score-label">Total Questions</span>
+                        <span class="score-value" id="totalQuestions">0</span>
+                    </div>
+                    <div class="score-box">
+                        <span class="score-label">Correct Answers</span>
+                        <span class="score-value score-correct" id="correctAnswers">0</span>
+                    </div>
+                    <div class="score-box">
+                        <span class="score-label">Wrong Answers</span>
+                        <span class="score-value score-wrong" id="wrongAnswers">0</span>
+                    </div>
+                    <div class="score-box score-highlight">
+                        <span class="score-label">Percentage</span>
+                        <span class="score-value" id="percentage">0%</span>
+                    </div>
+                </div>
+
+                <div class="review-section">
+                    <h2>Correct Answers Review</h2>
+                    <div id="answerReviewList" class="review-list">
+                        <!-- Answer review items rendered dynamically from backend JSON -->
+                    </div>
+                </div>
+
+                <div class="quiz-footer">
+                    <a href="index.html" class="btn btn-secondary">Back to Home</a>
+                    <button type="button" class="btn btn-primary" id="restartQuizBtn">Restart Quiz</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Java Quiz Application &middot; Score calculated on Apache Tomcat using Java Servlets</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
