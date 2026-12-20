@@ -30,7 +30,7 @@ public class Quiz {
             ),
             new Question(
                 4,
-                "Which data type stores whole numbers?",
+                "Which data type stores integer numbers?",
                 new String[] { "int", "String", "boolean", "char" },
                 "A"
             ),
@@ -42,10 +42,34 @@ public class Quiz {
             ),
             new Question(
                 6,
-                "While is a _____ tested loop.",
+                "while() is a _____ tested loop.",
                 new String[] { "Pre", "Post", "Both", "None" },
-                "A"
-            )
+                "A",
+            new Question(
+                7,
+                "Which of the following is NOT a primitive data type in Java?",
+                new String[] { "int","char", "boolean", "String", "char" },
+                "C"
+            ),
+            new Question(
+                8,
+                "What happens if you try to access an array index that does not exist?",
+                new String[] { "It returns null","It returns 0", "It throws an ArrayIndexOutOfBoundsException", "It causes a compile-time error"},
+                "C"
+            ),
+            
+            new Question(
+                9,
+                "What is the size of an int data type in Java?",
+                new String[] { "16 bits","32 bits", "64 bits", "depends on os"},
+                "B"
+            ),
+                
+            new Question(
+                10,
+                "How do you correctly compare the content of two String objects in Java?",
+                new String[] { "str1 == str2","str1.equals(str2)", "• str1 = str2", "str1.compare(str2)"},
+                "C")
         };
     }
 
